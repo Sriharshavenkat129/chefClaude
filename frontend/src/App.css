@@ -1,0 +1,160 @@
+:root{
+    --light:#FFFFFF;
+    --darkfont:#141413;
+    --main:#FAFAF8;
+    --lightGray:#F0EFEB;
+    --lightTomato:#D17557;
+    --lightfont:#475467;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: var(--main);
+}
+
+header{
+    height: 111px;
+    display: flex;
+    padding: 24px 16px;
+    background-color: var(--light);
+    box-shadow: 0px 1px 2px 0px rgba(0,0,0, 0.2) , 0px 1px 3px 0px rgba(0,0,0,0.10);
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    img{
+        width: 50px;
+    }
+    p{
+        font-size: 32px;
+    }
+}
+
+form{
+    margin-top: 40px;
+    height: 40px;
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    flex-wrap: 1;
+    input{
+        font-family:'Courier New', Courier, monospace;
+        min-width: 200px;
+        flex: 1;
+        max-width: 400px;
+        height: 38px;
+        padding: 9px 13px;
+        border: 3px solid #D1D5DB;
+        border-radius: 10px;
+    }
+    button{
+        height: 36px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: var(--darkfont);
+        color: white;
+        width: 160px;
+        border: none;
+        border-radius: 10px;
+        padding: 10px 13px;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: #262625;
+    }
+    button:active{
+        background-color: var(--darkfont);
+    }
+}
+
+main{
+    padding: 20px 40px;
+}
+
+.ingredients-list{
+    padding: 10px 16px;
+    width: 800px;
+    h2{
+        margin-top: 20px;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-bottom: 10px;
+    }
+    ul{
+        padding: 10px 16px;
+        list-style-type: disc;
+        color: var(--lightfont);
+        font-size: 18px;
+    }
+    li::marker{
+        font-size: 20px;
+    }
+}
+.recipe-reveal-container{
+    display: flex;
+    cursor: pointer;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+    gap:20px;
+    background-color: var(--lightGray);
+    padding: 20px 36px;
+    border-radius: 10px;
+    div{
+        h4{
+            font-family: 'Courier New', Courier, monospace;
+            margin-bottom:8px;
+            font-size: 20px;
+        }
+        p{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 14px;
+        }
+    }
+    button{
+        cursor: pointer;
+        min-width: 130px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: var(--lightTomato);
+        color: white;
+        font-size: 15px;
+        border: none;
+        border-radius: 10px;
+        padding: 10px 13px;
+        height: 38px;
+        max-width: 150px;
+        flex-grow: 1;
+        font-weight: 500;
+    }
+}
+.recipe-reveal-container:hover{
+    box-shadow: 0px 1px 3px 0px rgba(0,0,0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+.recipe-reveal-container button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0px 1px 3px 0px rgba(0,0,0, 0.2); ;
+    transition: all 0.3s ease-in-out;
+}
+.recipe-reveal-container button:active{
+    transform: scale(0.98);
+    box-shadow: 0px 1px 3px 0px rgba(0,0,0, 0.2); ;
+    transition: all 0.3s ease-in-out;
+}
+
+.recipe-section{
+    margin-top: 20px;
+    padding: 9px 16px;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    color: var(--darkfont);
+    font-family:Arial, Helvetica, sans-serif;
+    ul,ol{
+        padding:10px 20px;
+    }
+}

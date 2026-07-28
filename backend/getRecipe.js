@@ -1,4 +1,5 @@
 const {GoogleGenAI}=require('@google/genai')
+const {globalErrorHandler}=require('./globalMiddleware')
 require('dotenv').config()
 
 const ai=new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY})
@@ -20,7 +21,7 @@ const getRecipe=async (req,res,next)=>{
         res.status(200).json({"recipe":result.text})
         }
         catch(error){
-            res.status(500).json({"error":error})
+            next(error)
         }
 }
 
