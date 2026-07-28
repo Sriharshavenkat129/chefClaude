@@ -10,7 +10,7 @@ export default function Main() {
         const ingredient = formdata.get("ingredient")
         setIngredients(ele => [...ele, ingredient])
     }
-    const url = "http://localhost:3000/api/v1/getRecipe"
+    const url = "https://chefclaude-7bjw.onrender.com/api/v1/getRecipe"
     const getRecipe = async () => {
         try {
             const body = { "ingredients": ingredients }
