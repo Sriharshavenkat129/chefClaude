@@ -14,7 +14,7 @@ export default function Main() {
         setIngredients(ele => [...ele, ingredient])
     }
 
-    console.log(recipeSection.current)
+    //console.log(recipeSection.current)
     React.useEffect(function(){
         if(recipeSection.current)
             recipeSection.current.scrollIntoView({behavior:"smooth"})
