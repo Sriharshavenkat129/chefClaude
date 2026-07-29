@@ -56,6 +56,7 @@ form {
         padding: 9px 13px;
         border: 3px solid #D1D5DB;
         border-radius: 10px;
+        font-weight: 700;
     }
 
     button {
@@ -63,7 +64,8 @@ form {
         font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
         background-color: var(--darkfont);
         color: white;
-        width: 160px;
+        flex-grow: 1;
+        max-width: 180px;
         border: none;
         border-radius: 10px;
         padding: 10px 13px;
@@ -80,7 +82,7 @@ form {
 }
 
 main {
-    padding: 20px 40px;
+    padding: 20px 20px;
 }
 
 .ingredients-list {
@@ -113,7 +115,7 @@ main {
     flex: 1;
     gap: 20px;
     background-color: var(--lightGray);
-    padding: 20px 36px;
+    padding: 20px 16px;
     border-radius: 10px;
 
     div {
