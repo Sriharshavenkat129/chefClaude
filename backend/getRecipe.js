@@ -25,7 +25,7 @@ const getRecipe=async (req,res,next)=>{
                 }
             ],
             // Llama 3 is blazing fast and has great free limits
-            model: "llama3-8b-8192", 
+            model: "llama-3.1-8b-instant", 
             temperature: 0.7, // Adds just a little bit of creative flair
             });
 
@@ -34,6 +34,7 @@ const getRecipe=async (req,res,next)=>{
             res.status(200).json({"recipe":recipeText})
         }
         catch(error){
+            console.log(error)
             next(error)
         }
 }
