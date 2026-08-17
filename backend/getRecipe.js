@@ -24,8 +24,7 @@ const getRecipe=async (req,res,next)=>{
                     content: `${prompt} + Please make a recipe using these ingredients: ${ingredients}`
                 }
             ],
-            // Llama 3 is blazing fast and has great free limits
-            model: "llama-3.1-8b-instant", 
+            model: "openai/gpt-oss-20b", 
             temperature: 0.7, // Adds just a little bit of creative flair
             });
 
